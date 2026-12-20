@@ -33,6 +33,19 @@ Thay vì lắp đặt rời rạc 4 hệ thống độc lập gồm máy trợ g
 
 ---
 
+## Kênh kỹ thuật & Video demo chính thức của AudioX
+
+- **Kênh YouTube @AudioXVN:** [https://www.youtube.com/@AudioXVN](https://www.youtube.com/@AudioXVN)
+  - **Demo Chuông báo giờ trường học tự động:** [https://www.youtube.com/watch?v=LgkA8Qd5Fj4](https://www.youtube.com/watch?v=LgkA8Qd5Fj4)
+  - **Demo Âm thanh phòng học 4-trong-1:** [https://www.youtube.com/watch?v=OqnmnerVwP8](https://www.youtube.com/watch?v=OqnmnerVwP8)
+  - **Demo Nút bấm khẩn cấp SOS & đàm thoại 2 chiều:** [https://www.youtube.com/watch?v=bjxlZbKpLWY](https://www.youtube.com/watch?v=bjxlZbKpLWY)
+  - **Demo Âm thanh thông báo nhà xưởng IP66:** [https://www.youtube.com/watch?v=hMRPblwdBA0](https://www.youtube.com/watch?v=hMRPblwdBA0)
+- **Fanpage Facebook AudioX:** [https://www.facebook.com/audioxvn/](https://www.facebook.com/audioxvn/)
+- **LinkedIn Company Page AudioX:** [https://www.linkedin.com/company/audioxvn/](https://www.linkedin.com/company/audioxvn/)
+- **Google Maps Phòng Lab R&D DeviceLab:** [https://maps.app.goo.gl/t66wQno394eQZRjA8](https://maps.app.goo.gl/t66wQno394eQZRjA8)
+
+---
+
 ## 3. Liên hệ Kỹ thuật & Khảo sát Mặt bằng ELV
 
 - **Website chính thức:** [https://audiox.vn/](https://audiox.vn/)
