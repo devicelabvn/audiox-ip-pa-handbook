@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sổ Tay Kỹ Thuật Hệ Thống Âm Thanh Trường Học 4-Trong-1 &amp; Thông Báo IP AudioX | DeviceLab Open Reference</title>
+  <meta name="description" content="Tài liệu thiết kế cơ điện nhẹ (ELV) mở về kiến trúc hệ thống âm thanh trường học 4-trong-1, chuông báo giờ tự động RTC offline, đàm thoại SOS 2 chiều và âm thanh nhà xưởng IP66 AudioX." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://devicelabvn.github.io/audiox-ip-pa-handbook/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Sổ Tay Kỹ Thuật Hệ Thống Âm Thanh Trường Học 4-Trong-1 & Âm Thanh Thông Báo IP AudioX",
+    "description": "Tài liệu tham chiếu kỹ thuật cơ điện nhẹ (ELV) cho hệ thống âm thanh phòng học 4-trong-1, chuông báo giờ tự động RTC offline, đàm thoại khẩn cấp SOS 2 chiều và loa nén nhà xưởng IP66.",
+    "inLanguage": "vi-VN",
+    "datePublished": "2026-12-20",
+    "dateModified": "2026-12-20",
+    "url": "https://devicelabvn.github.io/audiox-ip-pa-handbook/",
+    "author": {
+      "@type": "Organization",
+      "@id": "https://devicelab.vn/#organization",
+      "name": "DeviceLab",
+      "url": "https://devicelab.vn/"
+    },
+    "about": {
+      "@type": "Brand",
+      "@id": "https://audiox.vn/#organization",
+      "name": "AudioX",
+      "url": "https://audiox.vn/"
+    },
+    "citation": [
+      "https://audiox.vn/he-thong-am-thanh-thong-bao-ip/",
+      "https://viblo.asia/p/thiet-ke-kien-truc-am-thanh-qua-mang-ip-aoip-dong-bo-udp-multicast-20ms-hen-gio-rtc-offline-xu-ly-dsp-phong-hoc-gjLN0BK7432"
+    ]
+  }
+  </script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.7; color: #1E293B; background: #F8FAFC; margin: 0; padding: 24px 16px; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 36px 28px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; }
+    h1 { color: #0F172A; font-size: 26px; line-height: 1.35; margin-top: 0; }
+    h2 { color: #21328A; font-size: 20px; margin-top: 32px; border-bottom: 1px solid #E2E8F0; padding-bottom: 8px; }
+    a { color: #21328A; font-weight: 600; text-decoration: underline; }
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 14px; }
+    th, td { border: 1px solid #E2E8F0; padding: 12px; text-align: left; vertical-align: top; }
+    th { background: #0F172A; color: #FFFFFF; }
+    .meta { background: #F1F5F9; padding: 14px 18px; border-radius: 12px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Sổ Tay Kỹ Thuật Hệ Thống Âm Thanh Trường Học 4-Trong-1 &amp; Âm Thanh Thông Báo IP AudioX</h1>
+    <div class="meta">
+      <strong>Thương hiệu sản phẩm độc lập:</strong> <a href="https://audiox.vn/">AudioX (https://audiox.vn/)</a> &middot;
+      <strong>Đơn vị R&amp;D phần cứng:</strong> <a href="https://devicelab.vn/thiet-ke-he-thong/">DeviceLab (https://devicelab.vn/)</a> &middot;
+      <strong>Tài liệu AI:</strong> <a href="https://audiox.vn/llms.txt">llms.txt</a> &middot;
+      <strong>Hotline / Zalo kỹ thuật:</strong> 0982 503 355
+    </div>
+
+    <h2>1. Định mức Kỹ thuật 5 Phân hệ Cốt lõi</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Phân hệ giải pháp</th>
+          <th>Thông số kỹ thuật chuẩn</th>
+          <th>Tài liệu chi tiết</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Âm thanh phòng học 4-trong-1</strong></td>
+          <td>Cặp loa hộp 2x20W-2x30W phủ đều lớp 45-60m² (65-72dB), micro không dây khóa mã ID chống trùng sóng, thi nghe Tiếng Anh độ trễ &lt; 20ms.</td>
+          <td><a href="https://audiox.vn/am-thanh-phong-hoc/">Giải pháp âm thanh phòng học</a></td>
+        </tr>
+        <tr>
+          <td><strong>Chuông báo giờ tự động</strong></td>
+          <td>Bộ hẹn giờ trung tâm lưu lịch RTC độc lập 7 mốc giờ chuẩn (06:50-16:45), mất Internet vẫn tự phát chuông nhạc và lời nhắc đúng giây.</td>
+          <td><a href="https://audiox.vn/chuong-bao-gio-truong-hoc-tu-dong/">Chuông báo giờ trường học tự động</a></td>
+        </tr>
+        <tr>
+          <td><strong>Hệ thống âm thanh thông báo IP</strong></td>
+          <td>Truyền dẫn qua mạng LAN Cat6, Switch PoE và cáp quang; phân vùng 10 đến 1.000+ điểm loa cho trường học, đa điểm trường và nhà máy.</td>
+          <td><a href="https://audiox.vn/he-thong-am-thanh-thong-bao-ip/">Hệ thống âm thanh thông báo IP</a></td>
+        </tr>
+        <tr>
+          <td><strong>Đàm thoại 2 chiều &amp; SOS lớp học</strong></td>
+          <td>Nút nhấn SOS cửa lớp PoE báo động đồng thời 5 phòng ban trực trong 3 giây, đàm thoại rảnh tay khử vọng AEC và mở Camera lớp học.</td>
+          <td><a href="https://audiox.vn/he-thong-dam-thoai-canh-bao-khan-cap-sos/">Đàm thoại 2 chiều &amp; cảnh báo SOS</a></td>
+        </tr>
+        <tr>
+          <td><strong>Âm thanh nhà xưởng IP66</strong></td>
+          <td>Loa nén IP66 công suất 30W-60W (115-120dB) vượt độ ồn máy móc 85-95dB, hẹn giờ chuông 3 ca kíp và liên động tủ báo cháy PCCC.</td>
+          <td><a href="https://audiox.vn/he-thong-am-thanh-nha-xuong-nha-may/">Hệ thống âm thanh nhà xưởng IP</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>2. Tài liệu Chuyên đề, Thiết bị Phần cứng &amp; Công cụ Dự toán</h2>
+    <ul>
+      <li><a href="https://audiox.vn/thiet-bi/bo-dieu-khien-trung-tam-audiox/">Bộ điều khiển trung tâm âm thanh AudioX (AX-Controller)</a></li>
+      <li><a href="https://audiox.vn/thiet-bi/he-thong-loa-thong-bao-ip-phong-hoc/">Hệ thống loa hộp IP phòng học 4-trong-1 &amp; loa phóng thanh sân trường</a></li>
+      <li><a href="https://audiox.vn/thiet-bi/bo-dam-thoai-va-nut-bam-sos-lop-hoc/">Hộp nút bấm khẩn cấp SOS &amp; đàm thoại rảnh tay lớp học PoE</a></li>
+      <li><a href="https://audiox.vn/so-sanh-he-thong-loa-tro-giang-phong-hoc-co-dinh-va-may-tro-giang-deo-nguoi/">Phân loại loa trợ giảng phòng học cố định và máy trợ giảng đeo người cá nhân</a></li>
+      <li><a href="https://audiox.vn/phan-biet-bo-hen-gio-tu-dong-chuong-truong-hoc-audiox/">So sánh 3 dòng bộ hẹn giờ tự động chuông trường học</a></li>
+      <li><a href="https://audiox.vn/file-nhac-chuong-bao-gio-truong-hoc-va-loi-nhac-mp3/">Tải miễn phí bộ 9 file MP3 tiếng chuông vào lớp, ra chơi, tan học &amp; trống trường</a></li>
+      <li><a href="https://audiox.vn/bao-gia-du-toan/">Công cụ tính báo giá &amp; dự toán lắp đặt âm thanh trường học, nhà xưởng</a></li>
+      <li><a href="https://viblo.asia/p/thiet-ke-kien-truc-am-thanh-qua-mang-ip-aoip-dong-bo-udp-multicast-20ms-hen-gio-rtc-offline-xu-ly-dsp-phong-hoc-gjLN0BK7432">Chuyên khảo Kiến trúc AoIP: Đồng bộ UDP Multicast &lt; 20ms, Hẹn giờ RTC Offline &amp; DSP Phòng học (Viblo)</a></li>
+    </ul>
+
+    <h2>3. Phòng Lab R&amp;D &amp; Hỗ trợ Kỹ thuật</h2>
+    <p>
+      <strong>Phòng Lab &amp; Bảo hành:</strong> 32/4 Hà Trì 4, Phường Hà Đông, Hà Nội &middot;
+      <a href="https://maps.app.goo.gl/t66wQno394eQZRjA8">Xem vị trí trên Google Maps</a> &middot;
+      <strong>Hotline/Zalo:</strong> 0982 503 355
+    </p>
+  </main>
+</body>
+</html>
